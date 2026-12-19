@@ -32,5 +32,4 @@ jobs:
           cat /proc/loadavg
           bash -e .github/test.sh
       - name: Final Step
-          run: echo "SUCCESS"
-
+        run: echo "SUCCESS"
